@@ -51,6 +51,10 @@ Provided by CharmCore: the `Debug.DebugMode` setting (off by default) places the
 - **`MinimumHit`:** extra tunable so tiny hits, if the host wants, do not eat the valuable.
 - **Local only:** the hook runs on the damaged player's own machine, so no network message is needed.
 
+## Held description
+
+`PillsCharm.Description` returns `Domain/NumbnessText.Describe`; CharmCore shows it while the valuable is held. Needs a CharmCore build that has `Charm.Description`.
+
 ## Runtime hygiene
 
 - **References and level state:** nothing needed. `Numbness` holds only the charm; no per-level state and no static game objects.

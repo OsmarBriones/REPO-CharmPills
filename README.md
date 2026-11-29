@@ -10,6 +10,8 @@ Numbness: while the Pills are in your pocket, every hit you take hurts only half
 2. Nothing else to do. Every time something hurts you, the damage is cut in half (never below 1 point), and the Pills lose a little of their value.
 3. Take the valuable out of the pocket and the power stops.
 
+Not sure what it does? Hold the Pills and a short description appears at the bottom of the screen.
+
 ## Features
 
 - **Numbness:** you take half the damage from monsters, falls and thrown objects alike. A hit always leaves at least 1 point of damage, and a hit that does not land (you are invincible for a moment) costs nothing.

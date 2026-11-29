@@ -16,6 +16,11 @@ Set `DebugMode = true` in the `Debug` section of `BepInEx/config/com.osmar.Charm
 - [ ] Take the valuable out: the power stops.
 - [ ] Use it until the valuable breaks: the slot empties, the power stops, no errors in the log.
 
+## Held description
+- [ ] Hold the Pills: its name and the description appear at the bottom, readable, not covering the inventory slots, with no flicker; they fade when you let go.
+- [ ] The sentence matches what the power does.
+- [ ] Change the settings it mentions on the host: the sentence follows.
+
 ## Settings
 - [ ] `WearPercent = 0`: halved damage, no wear.
 - [ ] `DamageMultiplier = 1`: no protection and no wear. `0.1`: a 20 hit becomes 2.
